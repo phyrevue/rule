@@ -8,3 +8,10 @@ DOMAIN-SUFFIX,lonxun.com.cn
 DOMAIN-SUFFIX,pwmat.com
 DOMAIN-SUFFIX,phyrevue.com
 DOMAIN,t.tuu.im
+
+# 并行科技 / ParaCloud / 北龙超算（含全部子域名）
+# Sources: https://www.paratera.com/ https://cloud.paratera.com/config.js
+# Sources: https://ai.paratera.com/ https://www.blsc.cn/
+DOMAIN-SUFFIX,paracloud.com
+DOMAIN-SUFFIX,paratera.com
+DOMAIN-SUFFIX,blsc.cn
