@@ -1,4 +1,4 @@
-# NXDOMAIN Report (2026-12-06 09:42:59Z)
+# NXDOMAIN Report (2026-12-07 10:49:40Z)
 
 Categories: OverseasAI
 Checked domains: 483
