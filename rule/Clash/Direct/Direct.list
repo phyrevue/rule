@@ -6,7 +6,7 @@
 # SOURCE: https://github.com/blackmatrix7/ios_rule_script (rule/Clash)
 # SOURCE-SETS: Lan, Direct, China, ChinaDNS, ChinaMaxNoIP
 # CUSTOM: rule/Clash/Direct/Direct_Custom.list
-# UPDATED: 2026-12-11 17:25:50Z
+# UPDATED: 2026-12-12 16:18:45Z
 # DOMAIN: 338
 # DOMAIN-SUFFIX: 110321
 # DOMAIN-KEYWORD: 50
