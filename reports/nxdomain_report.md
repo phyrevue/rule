@@ -1,10 +1,10 @@
-# NXDOMAIN Report (2026-12-13 15:18:19Z)
+# NXDOMAIN Report (2026-12-14 16:39:58Z)
 
 Categories: OverseasAI
 Checked domains: 483
 OK: 480
-NXDOMAIN: 2
-UNKNOWN: 1
+NXDOMAIN: 3
+UNKNOWN: 0
 
 Threshold: 3 consecutive NXDOMAIN
 
@@ -14,4 +14,4 @@ Threshold: 3 consecutive NXDOMAIN
 - windsurf.build
 
 ## Unknowns
-- comfyci.org
+- (none)
